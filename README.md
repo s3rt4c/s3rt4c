@@ -14,7 +14,7 @@ I build security-related projects and improve my penetration testing methodology
 
 ## Featured Projects
 
-### 🕸️ [Network Security & Threat Analysis Platform](https://github.com/s3rt4c/neo4j_project)
+### 🕸️ [Network Security & Threat Analysis Platform](https://github.com/s3rt4c/network-security-graph-analytics)
 
 **Python • Neo4j • FastAPI • React • TypeScript**
 
