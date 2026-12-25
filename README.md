@@ -1,47 +1,59 @@
 <div align="center">
 
-# Hi, I'm Sertaç Özdemir 👋
+# Sertaç Özdemir
 
-### Offensive Security
+**Vulnerability Research · Offensive Security · Security Engineering**
+
+[LinkedIn](https://www.linkedin.com/in/sertac-ozdemir) · [Hack The Box](https://app.hackthebox.com/users/1912945) · [TryHackMe](https://tryhackme.com/p/s3rt4c) · [YouTube](https://www.youtube.com/@s3rt4c)
 
 </div>
 
-## About Me
+## About
 
-Management Information Systems student and Computer Programming graduate focused on offensive security.
+Management Information Systems student at Bursa Uludağ University and Computer Programming graduate. I work on vulnerability research, penetration testing, and security engineering, with a growing focus on Active Directory security.
 
-I build security-related projects and improve my penetration testing methodology through hands-on labs and research.
+My experience includes security internships at Cyberwise and Sakarya University of Applied Sciences. I build security investigation tools and conduct hands-on research in authorized environments.
 
-## Featured Projects
+## Security Research
 
-### 🕸️ [Network Security & Threat Analysis Platform](https://github.com/s3rt4c/network-security-graph-analytics)
+| Recognition | Finding |
+| --- | --- |
+| [CVE-2026-136719 — LifterLMS](https://wpscan.com/vulnerability/7f694bb2-96da-44b7-bf0a-14d3377b547b/) | Arbitrary file read vulnerability; credited as the original researcher. |
+| [TU Delft — Hall of Fame (2025)](https://www.tudelft.nl/en/hall-of-fame) | Recognized for a responsible vulnerability disclosure. |
 
-**Python • Neo4j • FastAPI • React • TypeScript**
+## Selected Projects
 
-Graph-based platform for processing, correlating and visualizing network traffic and IDS data.
+### [Network Security Graph Analytics](https://github.com/s3rt4c/network-security-graph-analytics)
 
-### 🕒 [ThreatClock](https://github.com/s3rt4c/threatclock)
+Graph-based network telemetry investigation platform that correlates Zeek flow observations with Suricata IDS alerts, supports evidence-driven investigations and anomaly analytics, and connects to an optional read-only MCP interface.
 
-**Python • Apache Spark • Kafka**
+`Python` · `Neo4j` · `FastAPI` · `React` · `TypeScript` · `MCP`
 
-Academic ransomware early-warning project combining incidents, CVEs, news and external data sources.
+### [ThreatClock](https://github.com/s3rt4c/threatclock)
 
-### 📡 IoT Saha Güvenlik Analiz ve Zafiyet Tespit Kiti
+Academic ransomware early-warning and risk-scoring project combining threat intelligence, CVE data, and external signals through a big-data pipeline.
 
-**TÜBİTAK 2209-A • Raspberry Pi • IoT Security**
+`Python` · `Apache Kafka` · `Apache Spark` · `Machine Learning`
 
-Ongoing research project focused on IoT attack-surface analysis and repeatable vulnerability assessment.
+### [Local Academic Paper Analysis Chatbot](https://github.com/s3rt4c/academic-paper-analysis-chatbot)
 
-## Current Focus
+Local-first research assistant with evidence-grounded retrieval and bounded generation on consumer hardware.
 
-- Network and service enumeration
-- Web application penetration testing
-- Privilege escalation
-- Active Directory security fundamentals
-- Penetration testing methodology
+`Python` · `RAG` · `llama.cpp`
+
+### IoT Security Assessment Kit
+
+Ongoing TÜBİTAK 2209-A research project exploring IoT attack-surface analysis and repeatable vulnerability assessment.
+
+`Raspberry Pi` · `IoT Security`
+
+## Current Research Interests
+
+- Active Directory and Windows security
+- Web application security and vulnerability research
+- Internal penetration testing methodology
+- Agentic security and security automation
 
 ## Hands-on Practice
 
-[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-111927?style=flat-square&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/s3rt4c)
-[![PortSwigger](https://img.shields.io/badge/PortSwigger-Web%20Security%20Academy-FF6633?style=flat-square&logo=burpsuite&logoColor=white)](https://portswigger.net/web-security)
+[Hack The Box](https://app.hackthebox.com/users/1912945) · [TryHackMe](https://tryhackme.com/p/s3rt4c) · [PortSwigger Web Security Academy](https://portswigger.net/web-security)
