@@ -14,14 +14,14 @@ Management Information Systems student at Bursa Uludağ University and Computer 
 
 My experience includes security internships at Cyberwise and Sakarya University of Applied Sciences. I build security investigation tools and conduct hands-on research in authorized environments.
 
-## 🛡️ Security Research
+## Security Research
 
 | Recognition | Finding |
 | --- | --- |
 | [CVE-2026-136719 — LifterLMS](https://wpscan.com/vulnerability/7f694bb2-96da-44b7-bf0a-14d3377b547b/) | Arbitrary file read vulnerability; credited as the original researcher. |
 | [TU Delft — Hall of Fame (2025)](https://www.tudelft.nl/en/hall-of-fame) | Recognized for a responsible vulnerability disclosure. |
 
-## 🛠️ Selected Projects
+## Selected Projects
 
 ### [Network Security Graph Analytics](https://github.com/s3rt4c/network-security-graph-analytics)
 
@@ -47,13 +47,13 @@ Ongoing TÜBİTAK 2209-A research project exploring IoT attack-surface analysis 
 
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-344054?style=flat-square&logo=raspberrypi&logoColor=white) ![IoT Security](https://img.shields.io/badge/IoT%20Security-344054?style=flat-square)
 
-## 🎯 Current Research Interests
+## Current Research Interests
 
 - Active Directory and Windows security
 - Web application security and vulnerability research
 - Internal penetration testing methodology
 - Agentic security and security automation
 
-## 🧪 Hands-on Practice
+## Hands-on Practice
 
-[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-111927?style=flat-square&logo=hackthebox&logoColor=white)](https://app.hackthebox.com/users/1912945) [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/s3rt4c) [![PortSwigger Academy](https://img.shields.io/badge/PortSwigger%20Academy-C44B19?style=flat-square&logo=portswigger&logoColor=white)](https://portswigger.net/web-security)
+[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-111927?style=flat-square&logo=hackthebox&logoColor=9FEF00)](https://app.hackthebox.com/users/1912945) [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/s3rt4c) [![PortSwigger Academy](https://img.shields.io/badge/PortSwigger%20Academy-C44B19?style=flat-square&logo=portswigger&logoColor=white)](https://portswigger.net/web-security)
